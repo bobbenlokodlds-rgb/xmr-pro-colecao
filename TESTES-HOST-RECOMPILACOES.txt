@@ -1,0 +1,40 @@
+=== 45/XMRPRO: testes JVM locais ===
+Address and Keccak tests: OK
+Config tests: OK
+Six CPU presets: OK (1?256 CPUs, including >8, migration and sensor gates)
+Cooling policy tests: OK
+Motor: defina XMRIG com o caminho de um build Linux para testar contra a pool fictícia.
+=== 46/XMRPRO-Normal: testes JVM locais ===
+Address and Keccak tests: OK
+Config tests: OK
+Six CPU presets: OK (1?256 CPUs, including >8, migration and sensor gates)
+Cooling policy tests: OK
+Measured session peak tests: OK
+Motor: defina XMRIG com o caminho de um build Linux para testar contra a pool fictícia.
+=== 47/XMRPRO-Engajamento: testes JVM locais ===
+Address and Keccak tests: OK
+Config tests: OK
+Six CPU presets: OK (1?256 CPUs, including >8, migration and sensor gates)
+Cooling policy tests: OK
+Measured session peak tests: OK
+Engagement: daily streak, wheel odds, levels and CPU cap OK
+Bonus limiter wall=2129ms CPU=425ms (20.0%)
+Bonus limiter expiry and fail-closed: OK
+x86 8-byte boundary and signed conversion: OK
+Motor: defina XMRIG com o caminho de um build Linux para testar contra a pool fictícia.
+
+Estes são testes de código no computador; não executam os APKs no Android. Pool fictícia e rede TLS não foram repetidas nesta execução.
+
+=== 5.1-beta: testes de código no computador ===
+Local credentials: salted PBKDF2, input and wrong-password checks OK
+Address and Keccak tests: OK
+Config tests: OK
+Seven CPU presets: OK (1?256 CPUs, including >8, migration and sensor gates)
+Cooling policy tests: OK
+Measured session peak tests: OK
+Engagement: daily streak, wheel odds, levels and CPU cap OK
+Bonus limiter wall=2127ms CPU=425ms (20.0%)
+Bonus limiter expiry and fail-closed: OK
+x86 8-byte boundary and signed conversion: OK
+Motor: defina XMRIG com o caminho de um build Linux para testar contra a pool fictícia.
+Não houve execução do APK 5.1 em Android. Motor em pool fictícia e TLS em rede não foram repetidos.

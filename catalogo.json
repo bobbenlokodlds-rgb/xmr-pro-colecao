@@ -1,0 +1,179 @@
+{
+  "titulo": "XMR PRO — coleção de versões",
+  "creditos": "Emanuel",
+  "pasta": "https://github.com/bobbenlokodlds-rgb/xmr-pro-colecao/releases/tag/colecao-v1",
+  "pastas": {
+    "apks": "https://github.com/bobbenlokodlds-rgb/xmr-pro-colecao/releases/tag/colecao-v1",
+    "fontes": "https://github.com/bobbenlokodlds-rgb/xmr-pro-colecao/releases/tag/colecao-v1",
+    "videos": "https://github.com/bobbenlokodlds-rgb/xmr-pro-colecao/releases/tag/colecao-v1"
+  },
+  "videos": [
+    {
+      "versao": "5.2",
+      "descricao": "Guia gratuito, em slides narrados.",
+      "id": "1JQcp6Zm_t5x1Ole3X9yiNoqdbVRvJL3U",
+      "legenda_id": "https://github.com/bobbenlokodlds-rgb/xmr-pro-colecao/releases/download/colecao-v1/Video-guia-XMR-PRO-5.2.srt",
+      "download_url": "https://github.com/bobbenlokodlds-rgb/xmr-pro-colecao/releases/download/colecao-v1/Video-guia-XMR-PRO-5.2.mp4"
+    },
+    {
+      "versao": "5.1",
+      "descricao": "Histórico: referências a preços não se aplicam à 5.2 gratuita.",
+      "id": "1UTMPHvtjIjfE68hRKXWHLdbW4ISJ3Uuy",
+      "legenda_id": "https://github.com/bobbenlokodlds-rgb/xmr-pro-colecao/releases/download/colecao-v1/Video-guia-XMR-PRO-5.1.srt",
+      "download_url": "https://github.com/bobbenlokodlds-rgb/xmr-pro-colecao/releases/download/colecao-v1/Video-guia-XMR-PRO-5.1.mp4"
+    },
+    {
+      "versao": "4.5",
+      "descricao": "Guia histórico de Ano Novo.",
+      "id": "1rzbM9GAQJ8-Z1uusZMcacqk0LOPGdul2",
+      "download_url": "https://github.com/bobbenlokodlds-rgb/xmr-pro-colecao/releases/download/colecao-v1/Manual-XMR-PRO-4.5-Beta.mp4"
+    }
+  ],
+  "versoes": [
+    {
+      "versao": "5.2",
+      "titulo": "Grátis • Beta",
+      "tipo": "MAIS RECENTE CONCLUÍDA",
+      "apk": "https://github.com/bobbenlokodlds-rgb/xmr-pro-colecao/releases/download/colecao-v1/XMR-PRO-5.2-Gratuito.apk",
+      "fonte": "https://github.com/bobbenlokodlds-rgb/xmr-pro-colecao/releases/download/colecao-v1/Codigo-fonte-XMR-PRO-5.2-Gratis.zip",
+      "tamanho": "56,58 MB",
+      "sha256": "6649056a1d4ec058d4c2ab522a1a768054bb0db6d01de0efe2ecf32d1fd6759d",
+      "sobre": "Conta local, skins, roleta, Ultra Pro e Max gratuitos; XMRig com doação automática configurada em 0%.",
+      "aviso": "5 testes simulados passaram; APK não foi executado em celular ou emulador Android nesta rodada. Chat e ADM não estão configurados. Não inclui a atualização em andamento.",
+      "teste": "SIMULAÇÃO NO COMPUTADOR",
+      "fonte_parcial": false
+    },
+    {
+      "versao": "5.1",
+      "titulo": "Menu antigo • Beta",
+      "tipo": "RECOMPILADA",
+      "apk": "https://github.com/bobbenlokodlds-rgb/xmr-pro-colecao/releases/download/colecao-v1/XMR-PRO-5.1-RECOMPILADO.apk",
+      "fonte": "https://github.com/bobbenlokodlds-rgb/xmr-pro-colecao/releases/download/colecao-v1/Codigo-fonte-XMR-PRO-5.1-Beta.zip",
+      "tamanho": "56,56 MB",
+      "sha256": "13878411a54f18456a60c18514eaf5f4e62cdd0b3d98db173c10849d2bfaa492",
+      "sobre": "Atalhos do menu, conta local, recompensas e protótipo de suporte.",
+      "aviso": "APK recompilado e assinatura verificada, mas não executado em Android. ADM, chat e os antigos modos pagos estão bloqueados. Não faça pagamentos; referências a preços no vídeo são antigas.",
+      "teste": "SEM TESTE ANDROID DO APK RECOMPILADO",
+      "fonte_parcial": false
+    },
+    {
+      "versao": "5.0",
+      "titulo": "Ultra • Beta",
+      "tipo": "HISTÓRICA",
+      "apk": "https://github.com/bobbenlokodlds-rgb/xmr-pro-colecao/releases/download/colecao-v1/XMR-PRO-5.0-Beta.apk",
+      "fonte": "https://github.com/bobbenlokodlds-rgb/xmr-pro-colecao/releases/download/colecao-v1/Codigo-fonte-XMR-PRO-5.0-Beta.zip",
+      "tamanho": "56,45 MB",
+      "sha256": "b2638695337b60947fcd1cb2995d5dd9a880f6b08aebceed005347cb67098406",
+      "sobre": "Conta local, sete níveis de CPU, música, roleta e servidor protótipo.",
+      "aviso": "Testes no computador; o APK não foi executado no Android nessa rodada. ADM e modos pagos antigos estão bloqueados. Não faça pagamentos.",
+      "teste": "SIMULAÇÃO NO COMPUTADOR",
+      "fonte_parcial": false
+    },
+    {
+      "versao": "4.7",
+      "titulo": "Normal • Engajamento",
+      "tipo": "HISTÓRICA / RECOMPILADA",
+      "apk": "https://github.com/bobbenlokodlds-rgb/xmr-pro-colecao/releases/download/colecao-v1/XMR-PRO-4.7-RECOMPILADO.apk",
+      "fonte": "https://github.com/bobbenlokodlds-rgb/xmr-pro-colecao/releases/download/colecao-v1/Codigo-fonte-XMR-PRO-Normal-4.7.zip",
+      "tamanho": "28,95 MB",
+      "sha256": "4689becec5fb2a0d549c016020ef62e05fb85408c0c98118da4be0401f7bb4ef",
+      "sobre": "Check-in, roleta local e recompensas de esforço de CPU.",
+      "aviso": "Uma falha x86 em teste preliminar foi corrigida e retestada no APK anterior com pool fictícia. Este APK foi recompilado com músicas da série 5.0 e não foi executado no Android.",
+      "teste": "RECOMPILADA · TESTES HOST",
+      "fonte_parcial": false
+    },
+    {
+      "versao": "4.6",
+      "titulo": "Normal • Beta",
+      "tipo": "HISTÓRICA / RECOMPILADA",
+      "apk": "https://github.com/bobbenlokodlds-rgb/xmr-pro-colecao/releases/download/colecao-v1/XMR-PRO-4.6-RECOMPILADO.apk",
+      "fonte": "https://github.com/bobbenlokodlds-rgb/xmr-pro-colecao/releases/download/colecao-v1/Codigo-fonte-XMR-PRO-Normal.zip",
+      "tamanho": "25,77 MB",
+      "sha256": "be2d04f9b86ab18876847d6e4b2db3914428335986995d55d3f3cdb87b3e9ebc",
+      "sobre": "Menu normal, histórico, modo de CPU, skins e música.",
+      "aviso": "Em teste anterior de pouca memória, o motor terminou com código 137. Este APK foi recompilado com músicas da série 5.0 e não foi executado no Android.",
+      "teste": "RECOMPILADA · TESTES HOST",
+      "fonte_parcial": false
+    },
+    {
+      "versao": "4.5",
+      "titulo": "Ano Novo • Beta",
+      "tipo": "HISTÓRICA / RECOMPILADA",
+      "apk": "https://github.com/bobbenlokodlds-rgb/xmr-pro-colecao/releases/download/colecao-v1/XMR-PRO-4.5-RECOMPILADO.apk",
+      "fonte": "https://github.com/bobbenlokodlds-rgb/xmr-pro-colecao/releases/download/colecao-v1/Atualizacao-fontes-XMR-PRO-4.5-Beta.zip",
+      "tamanho": "23,21 MB",
+      "sha256": "e8aec885cf93b599d71c26d64f77a1413bcc35c9f72c7de16b0dbe777ba70212",
+      "sobre": "Tema de Ano Novo, skins, música, terminal e resfriamento preventivo.",
+      "aviso": "Revisão histórica testada em emulador; este APK foi recompilado com músicas da série 5.0 e não foi executado no Android. Segurança térmica física não foi validada.",
+      "teste": "RECOMPILADA · TESTES HOST",
+      "fonte_parcial": true
+    },
+    {
+      "versao": "4.1",
+      "titulo": "Natal • Ultra Pro",
+      "tipo": "HISTÓRICA",
+      "apk": "https://github.com/bobbenlokodlds-rgb/xmr-pro-colecao/releases/download/colecao-v1/XMR-PRO-4.1-Natal-Ultra-Pro-Historico.apk",
+      "fonte": "https://github.com/bobbenlokodlds-rgb/xmr-pro-colecao/releases/download/colecao-v1/Atualizacao-fontes-XMR-PRO-Natal-Ultra-Pro.zip",
+      "tamanho": "4,74 MB",
+      "sha256": "5712a0c00cecf3ec72dfb96383d2ea2216a410392aefa87b0d5869f3359d85b3",
+      "sobre": "Atalhos, skins, música e modo Ultra Pro.",
+      "aviso": "Teste em emulador com pool inválida. Modo intenso pode aquecer; IA real, ARM e som físico não foram comprovados.",
+      "teste": "TESTE LIMITADO EM EMULADOR",
+      "fonte_parcial": true
+    },
+    {
+      "versao": "4.0",
+      "titulo": "Natal • IA",
+      "tipo": "HISTÓRICA",
+      "apk": "https://github.com/bobbenlokodlds-rgb/xmr-pro-colecao/releases/download/colecao-v1/XMR-PRO-4.0-Natal-IA-Historico.apk",
+      "fonte": "https://github.com/bobbenlokodlds-rgb/xmr-pro-colecao/releases/download/colecao-v1/Atualizacao-fontes-XMR-PRO-Natal-IA.zip",
+      "tamanho": "4,37 MB",
+      "sha256": "e9ebcfbae7495a719cf2ab376bb0bd943e0b4f81d7d98e4794694fc2719baab0",
+      "sobre": "IA opcional, gravação de áudio e música.",
+      "aviso": "Testes de IA usaram chave fictícia e não demonstraram resposta Gemini real. Áudio e microfone físicos não foram testados.",
+      "teste": "TESTE LIMITADO EM EMULADOR",
+      "fonte_parcial": true
+    },
+    {
+      "versao": "3.1",
+      "titulo": "Natal • Bolinha",
+      "tipo": "HISTÓRICA",
+      "apk": "https://github.com/bobbenlokodlds-rgb/xmr-pro-colecao/releases/download/colecao-v1/XMR-PRO-3.1-Natal-Bolinha-Historico.apk",
+      "fonte": "https://github.com/bobbenlokodlds-rgb/xmr-pro-colecao/releases/download/colecao-v1/Atualizacao-fontes-XMR-PRO-Natal-Bolinha.zip",
+      "tamanho": "18,12 MB",
+      "sha256": "7f09815f5b718834ed204bf14841d3facce25c86d582fc3b63ffc80a48a94f3d",
+      "sobre": "Bolinha flutuante opcional e painel da sessão.",
+      "aviso": "A bolinha requer permissão para aparecer sobre outros apps. Testada em emulador, não em celular ARM físico.",
+      "teste": "TESTE LIMITADO EM EMULADOR",
+      "fonte_parcial": true
+    },
+    {
+      "versao": "3.0",
+      "titulo": "Edição de Natal",
+      "tipo": "HISTÓRICA",
+      "apk": "https://github.com/bobbenlokodlds-rgb/xmr-pro-colecao/releases/download/colecao-v1/XMR-PRO-3.0-Natal-Historico.apk",
+      "fonte": "https://github.com/bobbenlokodlds-rgb/xmr-pro-colecao/releases/download/colecao-v1/Codigo-fonte-XMR-PRO-Natal.zip",
+      "tamanho": "19,40 MB",
+      "sha256": "4f32448e2d16d945101e5958e4799868f390a041f2576bcf086b17fec212074f",
+      "sobre": "Abertura animada, tema de Natal e estatísticas.",
+      "aviso": "Interface e parada foram testadas em emulador. Áudio físico, ARM e share real não foram validados nessa versão.",
+      "teste": "TESTE LIMITADO EM EMULADOR",
+      "fonte_parcial": false
+    },
+    {
+      "versao": "2.0",
+      "titulo": "XMR PRO original",
+      "tipo": "HISTÓRICA",
+      "apk": "https://github.com/bobbenlokodlds-rgb/xmr-pro-colecao/releases/download/colecao-v1/XMR-PRO-2.0-Historico.apk",
+      "fonte": "https://github.com/bobbenlokodlds-rgb/xmr-pro-colecao/releases/download/colecao-v1/Codigo-fonte-XMR-PRO.zip",
+      "tamanho": "18,02 MB",
+      "sha256": "8fddc38ab5f10998b289b17818dd669a5b142844c9e4fad02b359afef600b05b",
+      "sobre": "Painel inicial, animação e controles de mineração.",
+      "aviso": "Em um teste real o emulador travou sob forte pressão de memória; nenhuma share real foi confirmada. Celular físico não foi testado.",
+      "teste": "FALHA EM TESTE DE POUCA MEMÓRIA",
+      "fonte_parcial": false
+    }
+  ],
+  "repositorio": "https://github.com/bobbenlokodlds-rgb/xmr-pro-colecao",
+  "drive_backup": "https://drive.google.com/drive/folders/13DH-WDO7LU-5v5FIwgizVrn6orzwjOMJ"
+}
