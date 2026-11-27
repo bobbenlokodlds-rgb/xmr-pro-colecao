@@ -10,7 +10,9 @@ Coleção histórica e experimental com **11 versões localizadas**, da 2.0 à 5
 - [Avisos e testes por versão](AVISOS-E-TESTES.md) • [testes locais das recompilações](TESTES-HOST-RECOMPILACOES.txt)
 - [SHA-256 dos arquivos da Release](SHA256-ARQUIVOS-RELEASE.txt) • [catálogo completo](catalogo.json)
 
-Na página, cada versão tem botões para o APK e sua fonte ou atualização. Os três guias em vídeo também estão na Release; para assistir no navegador, a página oferece links para as cópias dos vídeos no Drive.
+Na página, cada versão tem botões para o APK e sua fonte ou atualização. Os vídeos estão na Release; para assistir no navegador, a página oferece links para as cópias no Drive.
+
+**Novo vídeo:** [assistir no Drive](https://drive.google.com/file/d/10y-hBq3hjr6TpsoYn6-Gb-_3bIe1WpxD/view) ou [baixar MP4](https://github.com/bobbenlokodlds-rgb/xmr-pro-colecao/releases/download/colecao-v1/Video-XMR-PRO-Todas-as-Versoes.mp4). Explica o aplicativo, as versões, vantagens, desvantagens e testes; inclui agradecimentos e Pix opcional. [Legendas com sincronização estimada](https://github.com/bobbenlokodlds-rgb/xmr-pro-colecao/releases/download/colecao-v1/Video-XMR-PRO-Legendas.srt).
 
 ## Avisos essenciais
 
