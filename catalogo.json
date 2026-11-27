@@ -9,6 +9,13 @@
   },
   "videos": [
     {
+      "versao": "5.2 • anúncio vertical",
+      "descricao": "Grátis e sem anúncios no app, com uma voz. Tela simulada; APK experimental não executado em Android nesta rodada.",
+      "id": "1lpjP7XLYtSl9ZT92Ny1pRlGIbcAvpvEv",
+      "legenda_id": "https://github.com/bobbenlokodlds-rgb/xmr-pro-colecao/releases/download/colecao-v1/Anuncio-XMR-PRO-Legendas.srt",
+      "download_url": "https://github.com/bobbenlokodlds-rgb/xmr-pro-colecao/releases/download/colecao-v1/Anuncio-XMR-PRO-5.2-Vertical.mp4"
+    },
+    {
       "versao": "2.0 a 5.2",
       "descricao": "História, funcionamento, vantagens, desvantagens e testes; com agradecimentos e Pix voluntário. Prévias 5.1 e 5.2 são simuladas.",
       "id": "10y-hBq3hjr6TpsoYn6-Gb-_3bIe1WpxD",

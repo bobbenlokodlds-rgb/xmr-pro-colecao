@@ -12,7 +12,9 @@ Coleção histórica e experimental com **11 versões localizadas**, da 2.0 à 5
 
 Na página, cada versão tem botões para o APK e sua fonte ou atualização. Os vídeos estão na Release; para assistir no navegador, a página oferece links para as cópias no Drive.
 
-**Novo vídeo:** [assistir no Drive](https://drive.google.com/file/d/10y-hBq3hjr6TpsoYn6-Gb-_3bIe1WpxD/view) ou [baixar MP4](https://github.com/bobbenlokodlds-rgb/xmr-pro-colecao/releases/download/colecao-v1/Video-XMR-PRO-Todas-as-Versoes.mp4). Explica o aplicativo, as versões, vantagens, desvantagens e testes; inclui agradecimentos e Pix opcional. [Legendas com sincronização estimada](https://github.com/bobbenlokodlds-rgb/xmr-pro-colecao/releases/download/colecao-v1/Video-XMR-PRO-Legendas.srt).
+**Anúncio vertical 5.2:** [assistir no Drive](https://drive.google.com/file/d/1lpjP7XLYtSl9ZT92Ny1pRlGIbcAvpvEv/view) ou [baixar MP4](https://github.com/bobbenlokodlds-rgb/xmr-pro-colecao/releases/download/colecao-v1/Anuncio-XMR-PRO-5.2-Vertical.mp4). Destaque para os recursos grátis e sem anúncios no aplicativo, com uma voz e avisos. [Prévia vertical](https://github.com/bobbenlokodlds-rgb/xmr-pro-colecao/releases/download/colecao-v1/Previa-Anuncio-XMR-PRO-Vertical.png) • [legendas estimadas](https://github.com/bobbenlokodlds-rgb/xmr-pro-colecao/releases/download/colecao-v1/Anuncio-XMR-PRO-Legendas.srt).
+
+**Vídeo sobre todas as versões:** [assistir no Drive](https://drive.google.com/file/d/10y-hBq3hjr6TpsoYn6-Gb-_3bIe1WpxD/view) ou [baixar MP4](https://github.com/bobbenlokodlds-rgb/xmr-pro-colecao/releases/download/colecao-v1/Video-XMR-PRO-Todas-as-Versoes.mp4). Explica o aplicativo, as versões, vantagens, desvantagens e testes; inclui agradecimentos e Pix opcional. [Legendas com sincronização estimada](https://github.com/bobbenlokodlds-rgb/xmr-pro-colecao/releases/download/colecao-v1/Video-XMR-PRO-Legendas.srt).
 
 ## Avisos essenciais
 
